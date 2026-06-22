@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "docx": "^9.5.1",
-    "express": "^4.18.2",
+    "express": "^4.22.0",
     "pdfkit": "^0.17.1"
   }
 }
